@@ -5,13 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Little Parcel Lane Privacy</title>
 <!--
-  Source of the game's privacy policy, for GitHub Pages. The game repo is
-  private, so this page is published from padfoot33/padfoot33.github.io at
-  /little-parcel-lane/privacy/; edit it here and copy it there.
-  Replaces the 28 October 2026 text: banners in play, full-screen ads after levels, No Ads purchases and Restore.
-  Published 25 December 2026. Leave out numbers that Remote Config can change.
-  Keep it true to the build and to the Play Data safety form
-  (design/release/data-safety-v1.1.csv) in the same release.
+  Source of the game's privacy policy, for GitHub Pages. The game repo is private, so this page is published from
+  padfoot33/padfoot33.github.io at /little-parcel-lane/privacy/; edit it here and copy it there.
+  Adds Meta (Audience Network and the Facebook SDK) to the page published earlier on 25 December 2026.
+  Leave out numbers that Remote Config can change.
+  Keep it true to the build and to the Play Data safety form in the same release.
 -->
 <style>
   :root { --ink: #4f3116; --soft: #655044; --paper: #fff0d3; --line: #b89062; }
@@ -34,7 +32,8 @@
 <h1>Privacy Policy</h1>
 <p class="meta">Little Parcel Lane · Version 1.1 · Effective 25 December 2026</p>
 
-<p>Little Parcel Lane is a cozy puzzle game published by Stardust Pixel. Version 1.1 can show ads through Google AdMob, sell optional items through Google Play, and send gameplay and crash reports to Firebase, which is also Google. There is no account and no sign-in. We do not sell your data for money. We do share some data with Google to show and measure ads, as described below. Some privacy laws can count that as "selling" or "sharing" data.</p>
+<p>Little Parcel Lane is a cozy puzzle game published by Stardust Pixel. Version 1.1 can show ads through Google AdMob, including ads from Meta Audience Network, sell optional items through Google Play, and send gameplay and crash reports to Firebase, which is also Google. There is no account and no sign-in. We do not sell your data for money. We do share some data with Google and Meta (the company behind Facebook and Instagram) to show and measure ads, as described below. Some privacy laws can count that as "selling" or "sharing" data.</p>
+<p>Meta's part arrives in a game update after the date above. Until you have that update, the game sends nothing to Meta.</p>
 
 <h2>What stays on your phone</h2>
 <p>Your progress, coins, boosters, settings (music, sound, vibration) and a Support ID are saved on your device. We have no server that stores that save. Uninstalling the game, or clearing its storage in Android settings, deletes the copy on the phone.</p>
@@ -45,13 +44,20 @@
 <p>Your save may be in your device's Google backup. If Android backup is turned on, Android may include this game's save in your own Google account's device backup. That copy is yours, under Google's terms. We cannot see it or change it.</p>
 
 <h2>Ads</h2>
-<p>Ads are served by Google AdMob. When an ad request runs, AdMob can collect and share with Google, for advertising, analytics and fraud prevention:</p>
+<p>Google AdMob runs the ads in the game. When an ad request runs, AdMob can collect and share with Google, for advertising, analytics and fraud prevention:</p>
 <ul>
   <li>the Android advertising ID and other device or app ids</li>
   <li>an approximate location derived from the IP address (not a precise GPS location; the game does not ask for a location permission)</li>
   <li>ad interactions, such as an ad being shown or tapped</li>
   <li>diagnostics about the ad SDK</li>
 </ul>
+<p>Some full-screen ads and rewarded videos can come from <strong>Meta Audience Network</strong>. Banners do not. AdMob asks Meta whether it has an ad to offer, so Meta can receive data even when another company's ad is shown. Meta says it can receive:</p>
+<ul>
+  <li>device identifiers, such as the Android advertising ID</li>
+  <li>device details, such as the model, screen size, Android version and the versions of the ad software</li>
+  <li>how ads perform, such as whether an ad was shown, seen or tapped</li>
+</ul>
+<p>Meta also sees the phone's IP address when the phone connects to it. Meta uses this data under its own privacy policy: <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a>.</p>
 <p>The game can show three kinds of ads:</p>
 <ul>
   <li><strong>Banners.</strong> A small banner can sit at the bottom of the screen, including the home screen, the Shop, Settings and while you play a level. It is hidden during a full-screen ad, a purchase or a full-screen offer.</li>
@@ -60,6 +66,7 @@
 </ul>
 <p>We can change where and how often ads appear, and the limits, without a game update. A No Ads purchase removes banners and full-screen ads. Rewarded videos stay, and stay optional.</p>
 <p>Players in the EEA, the UK and Switzerland see Google's consent form before personalised ads. If you consent, ads can be personalised. If you allow storage but not personalisation, ads are not personalised. If you choose "Do not consent", Google may still show limited ads, and a reward can say that no ad is available right now. There is no separate setting that turns every ad off.</p>
+<p>Google's form lists the companies that can use your data for ads, and Meta is one of them.</p>
 <p>In those same places we do not store analytics or ad identifiers until you have answered the form. Ad personalisation follows that answer. Elsewhere, ads and analytics run without that form. Crash reports and the game's configuration do not wait for the form in any country. They use a Firebase installation ID and a Crashlytics installation id.</p>
 <p>Settings shows "Privacy choices" when Google's consent SDK says a choice applies to you (the EEA, the UK and Switzerland). It reopens the form. After you change the choice, the game stops asking for ads if Google says it must.</p>
 <p>To reset or delete the advertising ID on the phone: Android Settings, then Privacy (or Google), then Ads, then "Delete advertising ID" or "Reset advertising ID". The menu name depends on the phone and the Android version.</p>
@@ -79,13 +86,18 @@
 <p>Google Analytics keeps gameplay events for 14 months for explorations and funnels. Crash reports are kept for 90 days and then dropped by Firebase.</p>
 <p>Firebase's privacy page: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
+<h2>Measuring our ads on Facebook and Instagram</h2>
+<p>We may advertise the game on Facebook, Instagram and other Meta services. To learn which ads bring players, the game includes Meta's Facebook SDK. It tells Meta that the game was installed or opened, with device identifiers such as the advertising ID, device details, and network details such as the IP address, mobile operator, language and time zone. Meta can match this to an ad you saw or tapped.</p>
+<p>The game has no Facebook login. We do not send Meta your name, email address, Support ID, level progress or purchases.</p>
+<p>In the EEA, the UK and Switzerland, the Facebook SDK stays off until you have answered the consent form, and it stays off if you do not agree. Elsewhere, it runs without that form.</p>
+
 <h2>Permissions</h2>
 <p>Version 1.1 uses these permissions, and no location permission:</p>
 <ul>
-  <li>Internet, and a check of whether the network is available, so ads, purchases and analytics can reach Google</li>
+  <li>Internet, and a check of whether the network is available, so ads, purchases and analytics can reach Google, and ads and install measurement can reach Meta</li>
   <li>Google Play billing, so the Shop can sell coins, parcels and No Ads</li>
-  <li>Advertising ID (<code>AD_ID</code>) and Android's ad services IDs (ad ID, attribution and topics), so Google's ad library can use them. Firebase Analytics also uses the advertising ID</li>
-  <li>Install referrer, a Google Play service that tells Firebase which store page the install came from</li>
+  <li>Advertising ID (<code>AD_ID</code>) and Android's ad services IDs (ad ID, attribution and topics), so Google's ad library can use them. Firebase Analytics and Meta's software also use the advertising ID</li>
+  <li>Install referrer, a Google Play service that tells Firebase and the Facebook SDK where the install came from</li>
   <li>Wake lock and a foreground service, which Google's libraries use to finish short background work such as sending a crash report</li>
   <li>Vibration, for haptic feedback</li>
 </ul>
@@ -95,7 +107,7 @@
 
 <h2>Asking us to delete data</h2>
 <p>Email <a href="mailto:stardustpixel1211@gmail.com">stardustpixel1211@gmail.com</a> with the text from Settings, Support ID, Copy. That text is the Support ID, the app version and, when analytics was collecting, the Google Analytics app instance ID.</p>
-<p>We use the app instance ID to delete that Analytics user. The data stops showing in explorations within about 24 hours and is removed within 63 days. Crash reports expire after 90 days on their own. If the email has no app instance ID, there is no Analytics user for us to find. Play's order records stay with Google. The Support ID itself never left the device through the app. Clearing the game's storage, or uninstalling, removes the on-device save. A Google backup can still hold a copy until you delete that backup.</p>
+<p>We use the app instance ID to delete that Analytics user. The data stops showing in explorations within about 24 hours and is removed within 63 days. Crash reports expire after 90 days on their own. If the email has no app instance ID, there is no Analytics user for us to find. Play's order records stay with Google. We cannot look up or delete the data Meta holds about you: ask Meta through the privacy policy linked above. The Support ID itself never left the device through the app. Clearing the game's storage, or uninstalling, removes the on-device save. A Google backup can still hold a copy until you delete that backup.</p>
 
 <h2>Questions</h2>
 <p><strong>What happens to my coins if I reinstall?</strong> Progress and coins live on the device. With the device's Google backup on, Android copies the save about once a day, only while the phone is idle, on Wi-Fi, and backup is on, and it can restore that copy when you reinstall. Coins you bought after the last backup are not in it. If backup is off, a reinstall starts empty. Restore Purchases cannot bring back coins that were already added, and it cannot re-deliver a purchase that Play has already marked as used.</p>
