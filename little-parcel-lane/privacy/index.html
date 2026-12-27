@@ -93,7 +93,7 @@
 <p>Google and Apple keep their own order records under their own privacy policies. We cannot delete those. Apple's privacy policy: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
 
 <h2>Analytics and crash reports</h2>
-<p>Firebase Analytics receives an app instance ID, a Firebase installation ID, and gameplay events (for example screens, levels, and whether a purchase or an ad completed). While analytics is allowed to run, it also receives the advertising ID on Android, if the phone has one. On iPhone or iPad it may receive Apple's identifier for vendor, an id shared only by apps from the same developer, and the advertising identifier if you allow tracking. Google works out an approximate location from the IP address. Firebase Crashlytics receives crash logs and diagnostics, including a Crashlytics installation id, the device model and system version, and the level and screen you were on. Remote Config fetches the game's configuration, using details such as your country, language, time zone and app version. These go to Google so we can run and improve the game.</p>
+<p>Firebase Analytics receives an app instance ID, a Firebase installation ID, and gameplay events (for example screens, levels, whether a purchase or an ad completed, how much an ad paid, whether you tapped it, how long the game took to start, and your phone's memory size). While analytics is allowed to run, it also receives the advertising ID on Android, if the phone has one. On iPhone or iPad it may receive Apple's identifier for vendor, an id shared only by apps from the same developer, and the advertising identifier if you allow tracking. Google works out an approximate location from the IP address. Firebase Crashlytics receives crash logs and diagnostics, including a Crashlytics installation id, the device model and system version, and the level and screen you were on. Remote Config fetches the game's configuration, using details such as your country, language, time zone and app version. These go to Google so we can run and improve the game.</p>
 <p>Google Analytics keeps gameplay events for 14 months for explorations and funnels. Crash reports are kept for 90 days and then dropped by Firebase.</p>
 <p>Firebase's privacy page: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
@@ -102,7 +102,7 @@
 <p>PostHog receives:</p>
 <ul>
   <li>a random ID created on your device. It is not made from your advertising ID, your Support ID or any account</li>
-  <li>the same kind of gameplay events as Firebase Analytics, for example screens, levels, and purchases or ads that completed, with the same purchase details described above</li>
+  <li>the same kind of gameplay events as Firebase Analytics, for example screens, levels, purchases or ads that completed, with the same purchase details described above, how much an ad paid, whether you tapped it, how long the game took to start, and your phone's memory size</li>
   <li>errors in the game, with technical details of what failed</li>
   <li>the device model, screen size, system version and app version</li>
   <li>the IP address your device connects from, which gives an approximate location</li>
