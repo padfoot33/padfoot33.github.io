@@ -5,11 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Little Parcel Lane Privacy</title>
 <!--
-  Source of the game's privacy policy, for GitHub Pages. The game repo is private, so this page is published from
-  padfoot33/padfoot33.github.io at /little-parcel-lane/privacy/; edit it here and copy it there.
-  Adds Meta (Audience Network and the Facebook SDK) to the page published earlier on 25 December 2026.
-  Leave out numbers that Remote Config can change.
-  Keep it true to the build and to the Play Data safety form in the same release.
+  Privacy policy for Android, iPhone and iPad, written 27 December 2026. Goes to padfoot33/padfoot33.github.io at
+  /little-parcel-lane/privacy/. Leave out numbers that Remote Config can change.
+  Keep it true to the build, to Play's Data safety form and to Apple's App Privacy answers. What to check: ../notes.md.
 -->
 <style>
   :root { --ink: #4f3116; --soft: #655044; --paper: #fff0d3; --line: #b89062; }
@@ -24,34 +22,41 @@
   p, li { margin: .5rem 0; }
   .meta { color: var(--soft); font-size: .95rem; }
   a { color: inherit; }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 .3rem; }
 </style>
 </head>
 <body>
 <main>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Little Parcel Lane · Version 1.1 · Effective 25 December 2026</p>
+<p class="meta">Little Parcel Lane · Android, iPhone and iPad · Effective 27 December 2026</p>
 
-<p>Little Parcel Lane is a cozy puzzle game published by Stardust Pixel. Version 1.1 can show ads through Google AdMob, including ads from Meta Audience Network, sell optional items through Google Play, and send gameplay and crash reports to Firebase, which is also Google. There is no account and no sign-in. We do not sell your data for money. We do share some data with Google and Meta (the company behind Facebook and Instagram) to show and measure ads, as described below. Some privacy laws can count that as "selling" or "sharing" data.</p>
-<p>Meta's part arrives in a game update after the date above. Until you have that update, the game sends nothing to Meta.</p>
+<p>Little Parcel Lane is a cozy puzzle game published by Stardust Pixel. This policy covers the Android, iPhone and iPad versions. The game can show ads through Google AdMob, sell optional items through Google Play or the App Store, send gameplay and crash reports to Firebase, which is also Google, and send gameplay reports to PostHog, an analytics service. There is no account and no sign-in. We do not sell your data for money. We do share some data with Google to show and measure ads, and a later Android update will share some with Meta (the company behind Facebook and Instagram) too, as described below. Some privacy laws can count that as "selling" or "sharing" data.</p>
+<p>Some parts are not in every version of the game:</p>
+<ul>
+  <li><strong>PostHog, reminders and push messages</strong> are in the iPhone and iPad version. They come to Android in a game update after the date above. Until you have that update, the Android game sends nothing to PostHog, shows no reminders and has no push token.</li>
+  <li><strong>Meta's part</strong> is only for Android. It also arrives in a game update after the date above. Until you have that update, the game sends nothing to Meta. The iPhone and iPad version has no Meta software in it.</li>
+</ul>
 
-<h2>What stays on your phone</h2>
-<p>Your progress, coins, boosters, settings (music, sound, vibration) and a Support ID are saved on your device. We have no server that stores that save. Uninstalling the game, or clearing its storage in Android settings, deletes the copy on the phone.</p>
-<p>The game also keeps a local record of purchases it has granted (the product, the order id and Google Play's purchase token), so a paid order is added once and a No Ads purchase is remembered. That record stays on the device with the rest of the save. We never receive your card number, and the game does not send the full purchase token to us or to Firebase.</p>
-<p>The Support ID is a random code the game creates on the device. It is not made from your advertising ID or from any Google id. The game never sends it to us, to Firebase or to AdMob. Settings can copy it, with the app version, so you can paste it into an email. While analytics is allowed to run, that copy also includes the Google Analytics app instance ID, for the same email. The copy goes to your clipboard. The game still sends nothing by itself.</p>
+<h2>What stays on your device</h2>
+<p>Your progress, coins, boosters, settings (such as music, sound and vibration) and a Support ID are saved on your device. We have no server that stores that save. Deleting the game removes the copy on the device. On Android, clearing its storage in Android settings does too. On iPhone or iPad, "Offload App" keeps the save and "Delete App" removes it.</p>
+<p>The game also keeps a local record of purchases it has granted, so a paid order is added once and a No Ads purchase is remembered. On Android the record holds the product, the order id and Google Play's purchase token. On iPhone or iPad it holds the product and Apple's transaction ID. That record stays on the device with the rest of the save. We never receive your card number, and the game does not send Google Play's full purchase token or Apple's full transaction ID to us, to Firebase or to PostHog.</p>
+<p>The Support ID is a random code the game creates on the device. It is not made from your advertising ID or from any Google or Apple id. The game never sends it to us, to Firebase, to AdMob or to PostHog. Settings can copy it, with the app version, so you can paste it into an email. While analytics is allowed to run, that copy also includes the Google Analytics app instance ID and, while PostHog is running, your PostHog ID, for the same email. The copy goes to your clipboard. The game still sends nothing by itself.</p>
 
 <h2>Backup</h2>
-<p>Your save may be in your device's Google backup. If Android backup is turned on, Android may include this game's save in your own Google account's device backup. That copy is yours, under Google's terms. We cannot see it or change it.</p>
+<p><strong>Android.</strong> Your save may be in your device's Google backup. If Android backup is turned on, Android may include this game's save in your own Google account's device backup. That copy is yours, under Google's terms. We cannot see it or change it.</p>
+<p><strong>iPhone or iPad.</strong> If iCloud Backup is turned on, it may include this game's save. That copy is in your own iCloud account, under Apple's terms. We cannot see it or change it. To leave the game out: Settings, your name, iCloud, Storage, Backups, your iPhone or iPad, then turn the game off.</p>
 
 <h2>Ads</h2>
 <p>Google AdMob runs the ads in the game. When an ad request runs, AdMob can collect and share with Google, for advertising, analytics and fraud prevention:</p>
 <ul>
-  <li>the Android advertising ID and other device or app ids</li>
+  <li>on Android, the advertising ID and other device or app ids</li>
+  <li>on iPhone or iPad, device or app ids, including Apple's advertising identifier (IDFA) only if you allow tracking (see "Apple's tracking question" below)</li>
   <li>an approximate location derived from the IP address (not a precise GPS location; the game does not ask for a location permission)</li>
   <li>ad interactions, such as an ad being shown or tapped</li>
-  <li>diagnostics about the ad SDK</li>
+  <li>diagnostics and performance data about the ad SDK and the app, such as launch time</li>
 </ul>
-<p>Some full-screen ads and rewarded videos can come from <strong>Meta Audience Network</strong>. Banners do not. AdMob asks Meta whether it has an ad to offer, so Meta can receive data even when another company's ad is shown. Meta says it can receive:</p>
+<p><strong>Android only, after the update described at the top:</strong> some full-screen ads and rewarded videos can come from <strong>Meta Audience Network</strong>. Banners do not. AdMob asks Meta whether it has an ad to offer, so Meta can receive data even when another company's ad is shown. Meta says it can receive:</p>
 <ul>
   <li>device identifiers, such as the Android advertising ID</li>
   <li>device details, such as the model, screen size, Android version and the versions of the ad software</li>
@@ -66,55 +71,110 @@
 </ul>
 <p>We can change where and how often ads appear, and the limits, without a game update. A No Ads purchase removes banners and full-screen ads. Rewarded videos stay, and stay optional.</p>
 <p>Players in the EEA, the UK and Switzerland see Google's consent form before personalised ads. If you consent, ads can be personalised. If you allow storage but not personalisation, ads are not personalised. If you choose "Do not consent", Google may still show limited ads, and a reward can say that no ad is available right now. There is no separate setting that turns every ad off.</p>
-<p>Google's form lists the companies that can use your data for ads, and Meta is one of them.</p>
-<p>In those same places we do not store analytics or ad identifiers until you have answered the form. Ad personalisation follows that answer. Elsewhere, ads and analytics run without that form. Crash reports and the game's configuration do not wait for the form in any country. They use a Firebase installation ID and a Crashlytics installation id.</p>
+<p>Google's form lists the companies that can use your data for ads. Meta is on that list. The iPhone and iPad version has no Meta software in it.</p>
+<p>In those same places we do not store analytics or ad identifiers until you have answered the form, and PostHog waits for the form too. Ad personalisation follows that answer. Elsewhere, ads and analytics run without that form. Crash reports and the game's configuration do not wait for the form in any country. They use a Firebase installation ID and a Crashlytics installation id.</p>
 <p>Settings shows "Privacy choices" when Google's consent SDK says a choice applies to you (the EEA, the UK and Switzerland). It reopens the form. After you change the choice, the game stops asking for ads if Google says it must.</p>
+<h3>Apple's tracking question (iPhone and iPad)</h3>
+<p>On iPhone or iPad, the game can ask once for your permission to track, using Apple's own message. Where Google's consent form is shown, that comes first, and if you refuse it there, the game does not ask. If you allow tracking, Google can use your advertising identifier (IDFA) to show and measure ads, including ads based on your activity in other companies' apps and websites. If you say no, the game and Google's ads in it cannot read that identifier. You can still play everything, and you still see ads. You can change your answer at any time in your device's Settings, then Privacy &amp; Security, then Tracking.</p>
+<h3>Advertising ID on Android</h3>
 <p>To reset or delete the advertising ID on the phone: Android Settings, then Privacy (or Google), then Ads, then "Delete advertising ID" or "Reset advertising ID". The menu name depends on the phone and the Android version.</p>
+<h3>More from Google</h3>
 <p>How Google uses information from sites or apps that use our services: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. AdMob's own notes: <a href="https://support.google.com/admob/answer/6128543">support.google.com/admob/answer/6128543</a>.</p>
 
 <h2>In-app purchases</h2>
-<p>Google Play takes the payment. We do not see your card, bank account or full billing address. The game receives the product id, the order id and a purchase token, and keeps them on the device as described above. A purchase analytics event can include the product, its price and currency, and the order id, or a short code made from the token if there is no order id. The full purchase token is not included.</p>
+<p>Google Play takes the payment on Android, and Apple's App Store takes it on iPhone or iPad. We do not see your card, bank account or full billing address. The game receives the product id and proof of the purchase from the store (on Android, the order id and a purchase token; on iPhone or iPad, a transaction signed by Apple). It checks that proof on the device and keeps the record described above.</p>
+<p>A purchase analytics event can include the product, its price and currency, and an id for the order: on Android the order id, or a short code made from the token if there is no order id; on iPhone or iPad a short code made from Apple's transaction ID. The full purchase token or transaction ID is not included.</p>
 <p>There are two kinds of purchase:</p>
 <ul>
   <li><strong>Coins and parcels</strong> are used up once they are added. "Restore Purchases" can finish an order that was paid but not yet added. It cannot give back coins, boosters or heart time that were already added, and it cannot rebuild a save after you delete it.</li>
-  <li><strong>No Ads purchases</strong> (Remove Ads and No Ads Starter) remove banners and full-screen ads for good. You pay once, and Google Play remembers the purchase for the Google account that bought it. After a reinstall, or on another Android device with that account, the game checks Google Play by itself when it is online. "Restore Purchases" in the Shop or in Settings checks again. The coins and other extras in No Ads Starter are used up like any others.</li>
+  <li><strong>No Ads purchases</strong> (Remove Ads and No Ads Starter) remove banners and full-screen ads for good. You pay once. Google Play remembers the purchase for the Google account that bought it, and the App Store remembers it for the Apple Account that bought it. After a reinstall, or on another device of the same kind with that account, the game checks the store by itself when it is online. "Restore Purchases" in the Shop or in Settings checks again. A purchase does not carry over between Android and iPhone or iPad. The coins and other extras in No Ads Starter are used up like any others.</li>
 </ul>
-<p>Play keeps its own order records under Google's privacy policy. We cannot delete those.</p>
+<p><strong>Refunds</strong> are handled by the store that took the payment. For Google Play, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play's refund help</a>. For the App Store, ask Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<p>Google and Apple keep their own order records under their own privacy policies. We cannot delete those. Apple's privacy policy: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
 
 <h2>Analytics and crash reports</h2>
-<p>Firebase Analytics receives an app instance ID, a Firebase installation ID, and gameplay events (for example screens, levels, and whether a purchase or an ad completed). While analytics is allowed to run, it also receives the Android advertising ID, if the phone has one, and Google works out an approximate location from the IP address. Firebase Crashlytics receives crash logs and diagnostics, including a Crashlytics installation id, the phone model and Android version, and the level and screen you were on. Remote Config fetches the game's configuration, using details such as your country, language, time zone and app version. These go to Google so we can run and improve the game.</p>
+<p>Firebase Analytics receives an app instance ID, a Firebase installation ID, and gameplay events (for example screens, levels, and whether a purchase or an ad completed). While analytics is allowed to run, it also receives the advertising ID on Android, if the phone has one. On iPhone or iPad it may receive Apple's identifier for vendor, an id shared only by apps from the same developer, and the advertising identifier if you allow tracking. Google works out an approximate location from the IP address. Firebase Crashlytics receives crash logs and diagnostics, including a Crashlytics installation id, the device model and system version, and the level and screen you were on. Remote Config fetches the game's configuration, using details such as your country, language, time zone and app version. These go to Google so we can run and improve the game.</p>
 <p>Google Analytics keeps gameplay events for 14 months for explorations and funnels. Crash reports are kept for 90 days and then dropped by Firebase.</p>
 <p>Firebase's privacy page: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
-<h2>Measuring our ads on Facebook and Instagram</h2>
-<p>We may advertise the game on Facebook, Instagram and other Meta services. To learn which ads bring players, the game includes Meta's Facebook SDK. It tells Meta that the game was installed or opened, with device identifiers such as the advertising ID, device details, and network details such as the IP address, mobile operator, language and time zone. Meta can match this to an ad you saw or tapped.</p>
+<h2>PostHog: how people play</h2>
+<p>We use PostHog to understand how people play, where they get stuck and what goes wrong. The data is stored in PostHog's cloud in the European Union.</p>
+<p>PostHog receives:</p>
+<ul>
+  <li>a random ID created on your device. It is not made from your advertising ID, your Support ID or any account</li>
+  <li>the same kind of gameplay events as Firebase Analytics, for example screens, levels, and purchases or ads that completed, with the same purchase details described above</li>
+  <li>errors in the game, with technical details of what failed</li>
+  <li>the device model, screen size, system version and app version</li>
+  <li>the IP address your device connects from, which gives an approximate location</li>
+</ul>
+<p>PostHog does not get your name, email address, advertising ID, Support ID or full purchase token from the game.</p>
+<p><strong>When it runs.</strong> Nothing is sent to PostHog before you tap Continue on the game's start message. In the EEA, the UK and Switzerland, PostHog also stays off until you have answered the consent form, and it runs only if your answer allows it. If you later withdraw that choice in "Privacy choices", it stops.</p>
+<p><strong>How to turn it off.</strong> Open Settings in the game and switch off "Help improve the game". It is on by default. Switching it off stops PostHog completely, screen recordings included. It does not change ads, Firebase Analytics or crash reports.</p>
+<h3>Screen recordings</h3>
+<p><strong>Screen recording is off today.</strong> We may switch it on later, without a game update, for a share of Android players. This is how it works when it is on:</p>
+<ul>
+  <li>A recording is a series of pictures of the game's own screen and where it was touched. It never shows other apps, and it never uses your camera or microphone.</li>
+  <li>The Shop, purchase screens, ads and Settings, which shows your Support ID, are never recorded.</li>
+  <li>Nobody is recorded in the EEA, the UK or Switzerland, or on iPhone or iPad.</li>
+  <li>Recordings are stored in the European Union and kept for 30 days.</li>
+  <li>If you switched off "Help improve the game", you are not recorded.</li>
+</ul>
+<p>PostHog's privacy policy: <a href="https://posthog.com/privacy">posthog.com/privacy</a>.</p>
+
+<h2>Reminders and push messages</h2>
+<p>The game can remind you, for example when your hearts are full or a daily delivery is waiting. It asks you first. You get reminders only if you say yes and your device allows notifications from the game.</p>
+<ul>
+  <li><strong>Reminders</strong> are planned on your device by the game itself. No server is involved.</li>
+  <li><strong>Push messages</strong> are messages we may send to players through Firebase Cloud Messaging, a Google service. Only after you have allowed notifications does the game ask Google for a push token, a code that lets a message reach this copy of the game. Google holds the token together with a Firebase installation ID. On iPhone or iPad the message travels through Apple's push service, so Apple gives your device a token too. The game does not show us your token or save it anywhere else. Messages go to everyone who allowed them, or to all Android or all iPhone and iPad players, not to you by name.</li>
+</ul>
+<p>Firebase Analytics, and PostHog when it runs, can record your answer to the reminder question, that reminders were planned, and that you opened one. Firebase Analytics can also record that a push message arrived.</p>
+<p><strong>To turn them off</strong>, open Settings in the game and switch off "Reminders". That cancels planned reminders, stops push messages and deletes the push token. You can also turn off notifications for the game in your device's settings.</p>
+
+<h2>Measuring our ads on Facebook and Instagram (Android only)</h2>
+<p>This part arrives with the Android update described at the top. We may advertise the game on Facebook, Instagram and other Meta services. To learn which ads bring players, the Android game will include Meta's Facebook SDK. It tells Meta that the game was installed or opened, with device identifiers such as the advertising ID, device details, and network details such as the IP address, mobile operator, language and time zone. Meta can match this to an ad you saw or tapped.</p>
 <p>The game has no Facebook login. We do not send Meta your name, email address, Support ID, level progress or purchases.</p>
 <p>In the EEA, the UK and Switzerland, the Facebook SDK stays off until you have answered the consent form, and it stays off if you do not agree. Elsewhere, it runs without that form.</p>
 
 <h2>Permissions</h2>
-<p>Version 1.1 uses these permissions, and no location permission:</p>
+<p>The game does not ask for your location, contacts, photos, camera or microphone on any device.</p>
+<p>On iPhone or iPad, it can ask two questions through the system: Apple's tracking question, and whether it may send notifications.</p>
+<p>The Android version uses these permissions:</p>
 <ul>
-  <li>Internet, and a check of whether the network is available, so ads, purchases and analytics can reach Google, and ads and install measurement can reach Meta</li>
+  <li>Internet, and a check of whether the network is available, so ads, purchases and analytics can reach Google and, after the updates described at the top, PostHog and Meta can be reached</li>
   <li>Google Play billing, so the Shop can sell coins, parcels and No Ads</li>
-  <li>Advertising ID (<code>AD_ID</code>) and Android's ad services IDs (ad ID, attribution and topics), so Google's ad library can use them. Firebase Analytics and Meta's software also use the advertising ID</li>
-  <li>Install referrer, a Google Play service that tells Firebase and the Facebook SDK where the install came from</li>
+  <li>Advertising ID (<code>AD_ID</code>) and Android's ad services IDs (ad ID, attribution and topics), so Google's ad library can use them. Firebase Analytics also uses the advertising ID, and so will Meta's software</li>
+  <li>Install referrer, a Google Play service that tells Firebase, and later the Facebook SDK, where the install came from</li>
   <li>Wake lock and a foreground service, which Google's libraries use to finish short background work such as sending a crash report</li>
   <li>Vibration, for haptic feedback</li>
+  <li>Notifications and receiving push messages, once your version has reminders. Android 13 and later asks you before the game can show any</li>
 </ul>
 
 <h2>Children</h2>
-<p>The game has no violent or adult content. It is for players aged 13 and over, and it is not directed at children under 13. We do not market it as a children's app. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has used the game, email us and we will delete the analytics and crash data we can match.</p>
+<p>The game has no violent or adult content. It is for players aged 13 and over, and it is not directed at children under 13. We do not market it as a children's app. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has used the game, email us and we will delete the analytics, PostHog and crash data we can match.</p>
 
 <h2>Asking us to delete data</h2>
-<p>Email <a href="mailto:stardustpixel1211@gmail.com">stardustpixel1211@gmail.com</a> with the text from Settings, Support ID, Copy. That text is the Support ID, the app version and, when analytics was collecting, the Google Analytics app instance ID.</p>
-<p>We use the app instance ID to delete that Analytics user. The data stops showing in explorations within about 24 hours and is removed within 63 days. Crash reports expire after 90 days on their own. If the email has no app instance ID, there is no Analytics user for us to find. Play's order records stay with Google. We cannot look up or delete the data Meta holds about you: ask Meta through the privacy policy linked above. The Support ID itself never left the device through the app. Clearing the game's storage, or uninstalling, removes the on-device save. A Google backup can still hold a copy until you delete that backup.</p>
+<p>Email <a href="mailto:stardustpixel1211@gmail.com">stardustpixel1211@gmail.com</a> with the text from Settings, Support ID, Copy. That text is the Support ID, the app version and, when they were running, the Google Analytics app instance ID and your PostHog ID.</p>
+<ul>
+  <li><strong>Google Analytics:</strong> we use the app instance ID to delete that Analytics user. The data stops showing in explorations within about 24 hours and is removed within 63 days.</li>
+  <li><strong>PostHog:</strong> we use the PostHog ID to delete the events and any recordings under it. If you want no new data after that, switch off "Help improve the game" too.</li>
+  <li><strong>Crash reports</strong> expire after 90 days on their own.</li>
+  <li><strong>Push token:</strong> switch off "Reminders" in Settings, and the game deletes it.</li>
+</ul>
+<p>If the email has no app instance ID or PostHog ID, there is no Analytics or PostHog user for us to find. Copy the text before you switch off "Help improve the game" or delete the game, because the PostHog ID is in it only while PostHog is running.</p>
+<p>Order records stay with Google or Apple. We cannot look up or delete the data Meta holds about you: ask Meta through the privacy policy linked above. The Support ID itself never left the device through the app. Deleting the game removes the on-device save. A Google or iCloud backup can still hold a copy until you delete that backup.</p>
 
 <h2>Questions</h2>
-<p><strong>What happens to my coins if I reinstall?</strong> Progress and coins live on the device. With the device's Google backup on, Android copies the save about once a day, only while the phone is idle, on Wi-Fi, and backup is on, and it can restore that copy when you reinstall. Coins you bought after the last backup are not in it. If backup is off, a reinstall starts empty. Restore Purchases cannot bring back coins that were already added, and it cannot re-deliver a purchase that Play has already marked as used.</p>
-<p><strong>What happens to No Ads if I reinstall?</strong> It comes back when the game reaches Google Play with the Google account that bought it.</p>
+<p><strong>What happens to my coins if I reinstall?</strong> Progress and coins live on the device.</p>
+<ul>
+  <li><strong>Android:</strong> with the device's Google backup on, Android copies the save about once a day, only while the phone is idle, on Wi-Fi, and backup is on, and it can restore that copy when you reinstall. Coins you bought after the last backup are not in it. If backup is off, a reinstall starts empty.</li>
+  <li><strong>iPhone or iPad:</strong> deleting the game and installing it again starts empty. An iCloud backup can bring the save back only when you restore the whole iPhone or iPad from it.</li>
+</ul>
+<p>Restore Purchases cannot bring back coins that were already added, and it cannot re-deliver a purchase that the store has already marked as used.</p>
+<p><strong>Can I move my progress between Android and iPhone or iPad?</strong> No. There is no account, so the save stays with the device it was made on.</p>
+<p><strong>What happens to No Ads if I reinstall?</strong> It comes back when the game reaches the store with the Google account or Apple Account that bought it.</p>
 
 <h2>Changes and contact</h2>
-<p>When what this page describes changes, we will update the page in the same release as the game and put a new date here. Questions: <a href="mailto:stardustpixel1211@gmail.com">stardustpixel1211@gmail.com</a>.</p>
+<p>When what this page describes changes, we will update the page in the same release as the game and put a new date here. See also our <a href="../terms/">Terms of Service</a>. Questions: <a href="mailto:stardustpixel1211@gmail.com">stardustpixel1211@gmail.com</a>.</p>
 
 </main>
 </body>
